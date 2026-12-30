@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-30T12:44:06.185Z",
+  "buildTime": "2026-12-30T22:50:03.554Z",
   "builtWith": {
     "toolchain": "1.0.0-alpha.95",
     "types": "1.0.0-alpha.95"
@@ -73,9 +73,9 @@
           "backgroundColor": "#6d28d9"
         },
         {
-          "label": "Official Simul",
+          "label": "Fast Release",
           "textColor": "#FFFFFF",
-          "backgroundColor": "#334155"
+          "backgroundColor": "#15803d"
         },
         {
           "label": "Best Images",
